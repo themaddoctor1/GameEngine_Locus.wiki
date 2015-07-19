@@ -15,7 +15,7 @@ The 3D Graphics portion of the engine allows for programs to draw items in three
 ### Indirectly Used
 [gui.Interface](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Interface-(Class))
 
-physics.Coordinate
+[physics.Coordinate](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Coordinate-(Class))
 
-physics.Vector
+[physics.Vector](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Vector-(Class))
 
