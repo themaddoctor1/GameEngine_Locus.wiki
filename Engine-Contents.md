@@ -2,5 +2,5 @@ Locus contains code for several functions that can be used for whatever the user
 
 |Feature|Summary|
 |:--:|:--:|
-|3D Graphics|Allows for drawing in three dimensions.|
+|[3D Graphics](https://github.com/themaddoctor1/GameEngine_Locus/wiki/3D-Graphics)|Allows for drawing in three dimensions.|
 |Simulation|A start for simulating things.|
