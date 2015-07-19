@@ -6,14 +6,14 @@ The 3D Graphics portion of the engine allows for programs to draw items in three
 
 
 ### Directly Used
-gui.Camera
+[gui.Camera](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Camera-(Class))
 
-gui.Interface3D
+[gui.Interface3D](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Interface3D-(Class))
 
-gui.shapes.*
+[gui.shapes.*](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Camera-(Package))
 
 ### Indirectly Used
-gui.Interface
+[gui.Interface](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Interface-(Class))
 
 physics.Coordinate
 
