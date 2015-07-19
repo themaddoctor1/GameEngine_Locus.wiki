@@ -1,0 +1,3 @@
+**Welcome to the GameEngine_Locus wiki!**
+
+Locus is a very simple game engine whose purpose is to allow for simple three dimensional graphics and simulations to be performed. This engine has been used to create several programs, including [Battlefield Commander](https://github.com/themaddoctor1/BattlefieldCommanderGame) and [Mesh Simulation](https://github.com/themaddoctor1/MeshSimulation). The code was pulled off of several of my past projects, including these two, and over time the code that is now in this repository came into being.
