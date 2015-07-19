@@ -4,4 +4,4 @@ Locus contains code for several functions that can be used for whatever the user
 |:--:|:--:|
 |[3D Graphics](https://github.com/themaddoctor1/GameEngine_Locus/wiki/3D-Graphics)|Allows for drawing in three dimensions.|
 |[3D Physics](https://github.com/themaddoctor1/GameEngine_Locus/wiki/3D Physics)|Has several data types that help with simulations.|
-|Simulation|A start for simulating things.|
+|[Simulation](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Simulation)|A start for simulating things.|
