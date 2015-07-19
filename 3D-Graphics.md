@@ -10,7 +10,7 @@ The 3D Graphics portion of the engine allows for programs to draw items in three
 
 [gui.Interface3D](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Interface3D-(Class))
 
-[gui.shapes.*](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Camera-(Package))
+[gui.shapes.*](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Shapes-(Package))
 
 ### Indirectly Used
 [gui.Interface](https://github.com/themaddoctor1/GameEngine_Locus/wiki/Interface-(Class))
